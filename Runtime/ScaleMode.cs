@@ -4,5 +4,6 @@ namespace EGG.Stats
     {
         Flat = 0,
         Multiplicative = 1,
+        Inverse = 2,
     }
 }
